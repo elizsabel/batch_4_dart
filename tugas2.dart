@@ -26,20 +26,12 @@ void main() {
   print("nilai Kehadiran Anda: $nilaikehadiran");
   print("Rata-rata nilai akhir dari UTS dan UAS Anda: $nilaiRata");
 
-  if (nilaiRata >= 70 &&
-      nilaikehadiran >= 0.75 &&
-      nilaiUAS >= 60 &&
-      nilaiUTS >= 60) {
+    //buatlah 
+  if (nilaiRata >= 70 && nilaikehadiran >= 0.75 && nilaiUAS >= 60 && nilaiUTS >= 60) {
     print("Selamat, Anda LULUS");
-  } else if (nilaiRata >= 70 &&
-      nilaikehadiran >= 0.75 &&
-      nilaiUAS < 60 &&
-      nilaiUTS >= 60) {
+  } else if (nilaiRata >= 70 && nilaikehadiran >= 0.75 && nilaiUAS < 60 && nilaiUTS >= 60) {
     print("Selamat, Anda LULUS");
-  } else if (nilaiRata >= 70 &&
-      nilaikehadiran >= 0.75 &&
-      nilaiUAS >= 60 &&
-      nilaiUTS < 60) {
+  } else if (nilaiRata >= 70 && nilaikehadiran >= 0.75 && nilaiUAS >= 60 && nilaiUTS < 60) {
     print("Selamat, Anda LULUS.");
   } else
     print("Maaf, Anda Belum Lulus.");
